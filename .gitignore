@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Generated archives
+*.zip
+*.tar
+*.tar.gz
+
+# Cursor / local editor state
+.cursor/
+.vscode/
